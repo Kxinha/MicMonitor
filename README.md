@@ -1,6 +1,6 @@
 ## MicMonitor — microphone activity tray icon (Windows)
 
-> **Archived:** this Java prototype grew into [MicWatch](https://github.com/Kxinha/MicWatch), a native tray indicator for KDE/PipeWire.
+> This repository is archived. For a newer microphone indicator for Linux (KDE/PipeWire), see [MicWatch](https://github.com/Kxinha/MicWatch).
 
 Monitors microphone input level and shows it as a tray icon on Windows. Useful in call centers, where you need to know at a glance whether your mic is muted. Works well together with MicMute for better feedback on mic state and noise.
 
