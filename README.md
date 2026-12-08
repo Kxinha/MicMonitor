@@ -1,21 +1,21 @@
-## Monitoramento Microfone em TryIcon
+## MicMonitor — microphone activity tray icon (Windows)
 
-Esse programa monitora o ruido do microfone.
-É interessante para uso em empresas de atendimento (CallCenters) onde é importante saber se o microfone está mutado ou não.
-Bom para trabalhar em conjunto com MicMute, vai ter um feedback melhor do microfone e o ruído.
+> **Archived:** this Java prototype grew into [MicWatch](https://github.com/Kxinha/MicWatch), a native tray indicator for KDE/PipeWire.
 
-## Como ele funciona?❓
+Monitors microphone input level and shows it as a tray icon on Windows. Useful in call centers, where you need to know at a glance whether your mic is muted. Works well together with MicMute for better feedback on mic state and noise.
 
-Selecione o microfone que deseja monitorar:  
-  
-![Texto alternativo](https://i.ibb.co/JjhhHNTq/image.png)
-![Texto alternativo](https://i.ibb.co/x42Dw1D/image.png).
+## How it works ❓
 
-Após selecionado, clique em OK e o programa irá monitorar o uso real do microfone e exibir um tryicon no Windows:
+Pick the microphone to monitor:
 
-![Texto alternativo](https://i.ibb.co/bM74RFkT/image.png).
+![Device picker](https://i.ibb.co/JjhhHNTq/image.png)
+![Device picker](https://i.ibb.co/x42Dw1D/image.png)
 
-### Conformidade e Compatibilidade
+Click OK and the program watches real microphone usage and shows a tray icon:
 
-- Scripts escritos em Java
-- Necessário JDK 23 ou mais recente devido a lib javax.sound.sampled
+![Tray icon](https://i.ibb.co/bM74RFkT/image.png)
+
+### Requirements
+
+- Written in Java
+- JDK 23 or newer (uses `javax.sound.sampled`)
